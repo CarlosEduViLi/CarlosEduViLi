@@ -1,46 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="255" viewBox="0 0 960 255" role="img" aria-labelledby="title desc">
   <title id="title">Carlos Eduardo Viana Lima</title>
-  <desc id="desc">Desenvolvedor Full Stack. Backend, dados e geotecnologia. Um sol dourado se põe sobre um horizonte em tons de violeta e laranja.</desc>
+  <desc id="desc">Desenvolvedor Full Stack. Backend, dados e geotecnologia.</desc>
   <defs>
-    <clipPath id="edge"><rect width="960" height="255" rx="24"/></clipPath>
-    <linearGradient id="sky" x1="0%" y1="0%" x2="16%" y2="100%">
-      <stop stop-color="#231633"/>
-      <stop offset=".37" stop-color="#5e2b55"/>
-      <stop offset=".72" stop-color="#bf595b"/>
-      <stop offset="1" stop-color="#f6a365"/>
-    </linearGradient>
-    <radialGradient id="haze" cx="81%" cy="74%" r="38%">
-      <stop stop-color="#ffba73" stop-opacity=".95"/>
-      <stop offset=".51" stop-color="#f38b70" stop-opacity=".36"/>
-      <stop offset="1" stop-color="#e68a78" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="sun" x2="0%" y2="100%">
-      <stop stop-color="#fff1bc"/>
-      <stop offset="1" stop-color="#ff9f5d"/>
-    </linearGradient>
-    <linearGradient id="shade">
-      <stop stop-color="#1c1228" stop-opacity=".96"/>
-      <stop offset=".40" stop-color="#27162f" stop-opacity=".88"/>
-      <stop offset=".61" stop-color="#2e1835" stop-opacity=".48"/>
-      <stop offset=".77" stop-color="#2e1835" stop-opacity="0"/>
+    <linearGradient id="entardecer" x1="0%" y1="5%" x2="100%" y2="70%">
+      <stop offset="0%" stop-color="#24142F"/>
+      <stop offset="31%" stop-color="#442248"/>
+      <stop offset="62%" stop-color="#793957"/>
+      <stop offset="83%" stop-color="#C46A61"/>
+      <stop offset="100%" stop-color="#F4A46C"/>
     </linearGradient>
   </defs>
-  <g clip-path="url(#edge)">
-    <rect width="960" height="255" fill="url(#sky)"/>
-    <rect width="960" height="255" fill="url(#haze)"/>
-    <circle cx="789" cy="164" r="54" fill="url(#sun)"/>
-    <g fill="none" stroke="#ffd3ac" stroke-linecap="round">
-      <path d="M670 104h37m12 0h42m91 18h61m-54 34h35" stroke-opacity=".40" stroke-width="1.2"/>
-      <path d="M709 183h24m111 0h54m16 0h25" stroke-opacity=".45"/>
-    </g>
-    <path d="M0 205Q95 188 184 204T376 201Q497 185 588 201T741 214Q861 206 960 194V255H0Z" fill="#6a3654"/>
-    <path d="M0 225Q107 200 217 219T420 224Q502 203 606 225T804 229Q881 218 960 225V255H0Z" fill="#41243e"/>
-    <path d="M0 238Q166 228 287 241T567 241Q701 228 824 244L960 235V255H0Z" fill="#271b33"/>
-    <rect width="960" height="255" fill="url(#shade)"/>
-    <rect x="54" y="45" width="38" height="4" rx="2" fill="#ffbd80"/>
-    <text x="54" y="84" fill="#ffd6ac" font-family="monospace" font-size="21" font-weight="700" letter-spacing="2">DESENVOLVEDOR FULL STACK</text>
-    <text x="51" y="139" fill="#fff8f3" font-family="system-ui, sans-serif" font-size="49" font-weight="700">Carlos Eduardo Viana Lima</text>
-    <text x="54" y="190" fill="#f3dbeb" font-family="system-ui, sans-serif" font-size="27">Backend, dados e geotecnologia</text>
-    <rect x=".6" y=".6" width="958.8" height="253.8" rx="23.4" fill="none" stroke="#ffcca5" stroke-opacity=".28"/>
-  </g>
+  <rect width="960" height="255" rx="24" fill="url(#entardecer)"/>
+  <text x="54" y="79" fill="#FFDFCF" font-family="system-ui, sans-serif" font-size="20" font-weight="650" letter-spacing="2.1">DESENVOLVEDOR FULL STACK</text>
+  <text x="51" y="137" fill="#FFF8F4" font-family="system-ui, sans-serif" font-size="49" font-weight="700">Carlos Eduardo Viana Lima</text>
+  <text x="54" y="184" fill="#FFE6DF" font-family="system-ui, sans-serif" font-size="26">Backend, dados e geotecnologia</text>
 </svg>
