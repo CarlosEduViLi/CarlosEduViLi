@@ -1,4 +1,4 @@
-<h1 align="center"><img src="./assets/perfil-banner.svg" width="960" alt="Carlos Eduardo Viana Lima · Desenvolvedor Full Stack"></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/CarlosEduViLi/CarlosEduViLi/067f5cc672e0d752883d8ce7cbf2514e541351d2/assets/perfil-banner.svg" width="960" alt="Carlos Eduardo Viana Lima · Desenvolvedor Full Stack"></h1>
 
 <p align="center"><strong>Palmas, TO</strong> · <a href="https://www.linkedin.com/in/carlos-eduardo-viana-lima-788547218/">LinkedIn</a></p>
 
