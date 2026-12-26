@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="255" viewBox="0 0 960 255" role="img" aria-labelledby="title desc">
   <title id="title">Carlos Eduardo Viana Lima</title>
-  <desc id="desc">Desenvolvedor Full Stack. Backend, dados e geotecnologia.</desc>
+  <desc id="desc">Full-Stack Developer. Backend, data, and geospatial technology.</desc>
   <defs>
     <linearGradient id="entardecer" x1="0%" y1="5%" x2="100%" y2="70%">
       <stop offset="0%" stop-color="#24142F"/>
@@ -11,7 +11,7 @@
     </linearGradient>
   </defs>
   <rect width="960" height="255" rx="24" fill="url(#entardecer)"/>
-  <text x="54" y="79" fill="#FFDFCF" font-family="system-ui, sans-serif" font-size="20" font-weight="650" letter-spacing="2.1">DESENVOLVEDOR FULL STACK</text>
+  <text x="54" y="79" fill="#FFDFCF" font-family="system-ui, sans-serif" font-size="20" font-weight="650" letter-spacing="2.1">FULL-STACK DEVELOPER</text>
   <text x="51" y="137" fill="#FFF8F4" font-family="system-ui, sans-serif" font-size="49" font-weight="700">Carlos Eduardo Viana Lima</text>
-  <text x="54" y="184" fill="#FFE6DF" font-family="system-ui, sans-serif" font-size="26">Backend, dados e geotecnologia</text>
+  <text x="54" y="184" fill="#FFE6DF" font-family="system-ui, sans-serif" font-size="26">Backend, data, and geospatial technology</text>
 </svg>
