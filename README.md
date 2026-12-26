@@ -1,22 +1,22 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/CarlosEduViLi/CarlosEduViLi/c8c45dede996481aac0862cf0d3a459dad837ee2/assets/perfil-banner.svg" width="960" alt="Carlos Eduardo Viana Lima · Desenvolvedor Full Stack"></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/CarlosEduViLi/CarlosEduViLi/1c51960ebf370b4a19be678a4b49512e25bd848d/assets/perfil-banner.svg" width="960" alt="Carlos Eduardo Viana Lima · Full-Stack Developer"></h1>
 
-<p align="center"><strong>Palmas, TO</strong> · <a href="https://www.linkedin.com/in/carlos-eduardo-viana-lima-788547218/">LinkedIn</a></p>
+<p align="center"><strong>Palmas, Tocantins, Brazil</strong> · <a href="https://www.linkedin.com/in/carlos-eduardo-viana-lima-788547218/">LinkedIn</a></p>
 
-Desenvolvo APIs e aplicações web com **Python, Django e PostgreSQL/PostGIS**. Meu foco é transformar dados em ferramentas que as pessoas conseguem usar, da consulta espacial no banco ao mapa interativo no navegador.
+I build APIs and web applications with **Python, Django, and PostgreSQL/PostGIS**. My focus is turning data into practical tools, from spatial database queries to interactive maps in the browser.
 
-## Trabalho e pesquisa
+## Work and Research
 
 ### CIGMA · UFT / SEMARH
-Desenvolvi funcionalidades para monitoramento ambiental no Tocantins. Trabalhei com consultas espaciais em **PostGIS**, mapas interativos em **Leaflet** e processamento assíncrono com **Celery** e **RabbitMQ**.
+I developed features for environmental monitoring in Tocantins, working with spatial queries in **PostGIS**, interactive maps with **Leaflet**, and asynchronous processing with **Celery** and **RabbitMQ**.
 
-### Pesquisa de mestrado · Desmatamento no Tocantins
-Uso dados geoespaciais e **Random Forest** para modelar a suscetibilidade ao desmatamento. A validação temporal ajuda a medir como o modelo se sai em períodos que não viu durante o treinamento.
+### Master's Research · Deforestation in Tocantins
+My research used geospatial data and **Random Forest** to model deforestation susceptibility. Temporal validation helped assess the model's performance on periods not seen during training.
 
-## Projeto público
+## Public Project
 
-- **[Lumine D’Lumière](https://github.com/CarlosEduViLi/Discord_LumineDLumiere)** · Bot para Discord com fila de reprodução, playlists por usuário e um minijogo de cafeteria. Um projeto pessoal em que juntei programação, música e RPG.
+- **[Lumine D’Lumière](https://github.com/CarlosEduViLi/Discord_LumineDLumiere)** · A Discord bot with a playback queue, user-specific playlists, and a coffee shop mini-game. A personal project that combines programming, music, and tabletop RPGs.
 
-## Tecnologias
+## Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-0B5845?style=flat-square&logo=django&logoColor=white)
@@ -25,11 +25,11 @@ Uso dados geoespaciais e **Random Forest** para modelar a suscetibilidade ao des
 ![Docker](https://img.shields.io/badge/Docker-185B98?style=flat-square&logo=docker&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-665308?style=flat-square&logo=javascript&logoColor=white)
 
-- **APIs e backend:** Django REST Framework, PHP e Laravel
-- **Interfaces e geodados:** JavaScript, Tailwind CSS, Leaflet e QGIS
-- **Processamento e análise:** Celery, RabbitMQ, pandas e scikit-learn
+- **APIs and backend:** Django REST Framework, PHP, and Laravel
+- **Frontend and geospatial data:** JavaScript, Tailwind CSS, Leaflet, and QGIS
+- **Data processing and analysis:** Celery, RabbitMQ, pandas, and scikit-learn
 
-## Formação · UFT
+## Education · Federal University of Tocantins (UFT)
 
-**Mestrado em Desenvolvimento Regional** · Em andamento  
-**Bacharelado em Ciência da Computação** · Concluído em 2024
+**Master's in Regional Development** · Thesis defense approved in 2026  
+**Bachelor's in Computer Science** · Completed in 2024
